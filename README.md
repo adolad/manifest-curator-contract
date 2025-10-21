@@ -1,0 +1,1 @@
+# manifest-curator-contract
